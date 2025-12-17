@@ -1,0 +1,38 @@
+# Gesture Detection System - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Computer Vision
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+mediapipe>=0.10.0
+
+# Machine Learning
+tensorflow>=2.15.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Emotion Detection
+fer>=22.5.0
+facenet-pytorch>=2.5.0
+
+# Video Processing
+moviepy>=1.0.3
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pillow>=10.0.0
+
+# Intel RealSense (Optional - for depth camera)
+pyrealsense2>=2.50.0
+
+# Audio (Optional)
+sounddevice>=0.4.6
+
+# Utilities
+tqdm>=4.65.0
+requests>=2.31.0
